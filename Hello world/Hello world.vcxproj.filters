@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="键盘录入的练习.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="if变量的练习.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="if的第三种格式练习.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="switch.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="switch_case穿透.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="for循环.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="流程控制语句练习.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="循环算法题6道.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="无限循环.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="循环嵌套打印矩形.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="循环高级打印直角三角形.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="打印99乘法表.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="制表符t.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="统计范围内的质数.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="读书随练第一章程序设计入门.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="读书随练第二章循环结构程序设计.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="数组练习.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="函数.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="读书随练第三章数组和字符串.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="结构体.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
